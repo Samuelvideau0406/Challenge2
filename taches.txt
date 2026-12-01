@@ -1,0 +1,5 @@
+id;tache;terminee
+1;je suis samuel;False
+2;j'ai 10 ans;False
+3;j'aime le foot;False
+4;je suis videau;False
